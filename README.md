@@ -1,10 +1,10 @@
 # jettus
 
 ## Description
-
+A TypeScript project using `zshy`, likely a CLI tool or shell utility.
 
 ## Goals
-- [ ] Add project goals
+- [ ] TBD
 
 ## Progress
 - [ ] Initial setup
